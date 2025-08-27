@@ -1,4 +1,4 @@
-import 'package:movie_apps/presentation/splash/pages/splash.dart';
+import 'package:movie_apps/presentation/auth/pages/splash.dart';
 
 class AppImages {
   static const basepath = 'assets/images/';
