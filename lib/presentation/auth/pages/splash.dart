@@ -3,8 +3,8 @@ import 'package:movie_apps/common/helper/navigation/app_navigation.dart';
 import 'package:movie_apps/core/configs/assets/app_images.dart';
 import 'package:movie_apps/presentation/auth/pages/Bloc/splash_cubit.dart';
 import 'package:movie_apps/presentation/auth/pages/Bloc/splash_state.dart';
-import 'package:movie_apps/presentation/auth/pages/home/pages/home.dart';
-import 'package:movie_apps/presentation/auth/pages/singin.dart';
+import 'package:movie_apps/presentation/auth/pages/home/home.dart';
+import 'package:movie_apps/presentation/auth/pages/home/singin.dart';
 
 class Splashpage extends StatelessWidget {
   const Splashpage({super.key});
